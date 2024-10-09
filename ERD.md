@@ -1,1 +1,1 @@
-<img width="1829" alt="스크린샷 2024-10-05 오후 8 20 34" src="https://github.com/user-attachments/assets/2d933f4b-676e-42a5-a81b-135e1a0c65a0">
+![스크린샷 2024-10-09 오후 12 20 03](https://github.com/user-attachments/assets/36870fe7-20a5-4410-b6cf-d3e5d05f406b)
